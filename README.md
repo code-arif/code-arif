@@ -49,10 +49,10 @@ Specialized in engineering high-throughput backend systems, real-time micro-arch
 | Project | Tech Stack Focus | Key Highlight / Architecture |
 | :--- | :--- | :--- |
 | **[Property Management System](https://github.com/code-arif/oc_workforce_housing_office)** | Laravel, Vue.js, MySQL | End-to-end property lease, tenant tracking, and management platform. |
+| **[Whistle Works](https://github.com/code-arif/whistle-works)** | Larvel, Vue.js, APIs | Community-driven Refareer, Director and Evaluator and Roster manage application |
 | **[Video Sharing System](https://github.com/code-arif/stream-tube)** | Laravel, Streaming APIs | YouTube-inspired architecture with adaptive media processing. |
-| **[Whistle Works](https://github.com/code-arif/whistle-works)** | Real-Time, Vue.js | Community-driven social audio platform built for real-time interaction. |
-| **[Multi-Vendor Storefront](https://github.com/code-arif/multi_functional_ecommerce_customer_storefront)** | Laravel, Vue.js, Tailwind | High-concurrency storefront for modern multi-vendor marketplaces. |
 | **[Realtime Reaction Chat](https://github.com/code-arif/achier_expert_reacti_chat_app)** | WebSockets, JS | Instant communication engine with real-time payload reactions. |
+| **[Multi-Vendor Storefront](https://github.com/code-arif/multi_functional_ecommerce_customer_storefront)** | Laravel, Vue.js, Tailwind | High-concurrency storefront for modern multi-vendor marketplaces. |
 | **[PWA Chat Engine](https://github.com/code-arif/real-time-chatting-web-app-api)** | API, Service Workers | Progressive Web App messaging architecture built for offline readiness. |
 | **[Habit & Activity Tracker](https://github.com/code-arif/Daily-Activity-and-Habit-Tracker-Frontend)** | Vue.js, Analytics | Metric-focused task tracking engine with visual analytical logging. |
 
