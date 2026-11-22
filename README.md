@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://media.licdn.com/dms/image/v2/D5616AQGAfNpiX5MCpw/profile-displaybackgroundimage-shrink_200_800/B56aGWkPTDIsAQ-/0/1793527444941?e=1795046400&v=beta&t=apNPTWfRinkiRAjBkjyCWzYjUo0J_8MPZN2IhCCFsqs" width="100%" alt="Header Banner" />
+  <img src="https://media.licdn.com/dms/image/v2/D5616AQGAfNpiX5MCpw/profile-displaybackgroundimage-shrink_350_1400/B56aGWkPTDIsAU-/0/1793527444941?e=1796860800&v=beta&t=WyVl_RCtPRuptOGOiRc_LTRqKWDpE7Sfc9WPFN5-Qsk" width="100%" alt="Header Banner" />
 </p>
 
 <h1 align="center">Ariful Islam</h1>
